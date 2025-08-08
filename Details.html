@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>DETAILS</title>
+  <link rel="stylesheet" href="Details.css">
+</head>
+<body>
+  <form>
+    <div id="detailsform" class="detailsform">
+      <ol>
+        <!-- Job Information -->
+        <li>
+          <fieldset id="jinfo" class="jinfo">
+            <legend>Job Information:</legend>
+
+            <label for="Category">Position Category*</label><br>
+            <select id="Category" name="category" required>
+              <option value="Empty">Select Category</option>
+              <option value="gateman">Gateman</option>
+              <option value="driver">Driver</option>
+              <option value="butler">Butler</option>
+              <option value="assistantmanagingdirector">Assitant Managing Director</option>
+              <option value="cleaner">Cleaner</option>
+              <option value="Secretary">Secretary</option>
+              <option value="managingdirector">managing Director</option>
+              <option value="persoanllassisatnt">Personal Assistant</option>
+              <option value="accountant">Accountant</option>
+              <option value="Cybersecurityanalyst">Cyber-security Analyst</option>
+            </select>
+
+            <label for="post">Post Applied For*</label><br>
+            <select id="post" name="post" required>
+              <option value="Empty">Select Post</option>
+              <option value="sgateman">Senior Gateman</option>
+              <option value="jdriver">Junior Driver</option>
+              <option value="jbutler">Junior Butler</option>
+              <option value="sassistantmanagingdirector">Senior Assitant Managing Director</option>
+              <option value="acleaner">Assistant Cleaner</option>
+              <option value="sSecretary">Senior Secretary</option>
+              <option value="smanagingdirector">Senior managing Director</option>
+              <option value="jpersoanllassisatnt">Junior Personal Assistant</option>
+              <option value="saccountant">Senior Accountant</option>
+              <option value="sCybersecurityanalyst">Senior Cyber-security Analyst</option>
+            </select>
+          </fieldset>
+        </li>
+
+        <!-- Personal Information -->
+        <li>
+          <fieldset id="pinfo" class="pinfo">
+            <legend>Personal Information:</legend>
+
+            <label for="name">Full Name*</label>
+            <input type="text" name="name" id="name" class="name" required>
+
+            <label for="sname">Surname*</label>
+            <input type="text" name="sname" id="sname" class="sname" required>
+
+            <label for="dob">Date Of Birth*</label>
+            <input type="date" name="dob" id="dob" class="dob" required>
+
+            <label for="placeofbirth">Place Of Birth*</label>
+            <input type="text" name="placeofbirth" id="placeofbirth" class="placeofbirth" required>
+
+            <label for="phomeadress">Permanent Home Address*</label>
+            <textarea name="phomeadress" id="phomeadress" class="phomeadress" placeholder="address" required></textarea>
+
+            <label for="caddress">Contact Home Address*</label>
+            <textarea name="caddress" id="caddress" class="caddress" required></textarea>
+
+            <label for="phone">Mobile Phone Number*</label>
+            <input type="text" name="phone" id="phone" class="phone" required>
+
+            <label for="eaddress">Email Address*</label>
+            <input type="email" name="eaddress" id="eaddress" class="eaddress" required>
+
+            <label for="nationality">Nationality*</label>
+            <input type="text" name="nationality" id="nationality" class="nationality" required>
+
+            <label for="stateoforigin">State Of Origin</label>
+            <input type="text" name="stateoforigin" id="stateoforigin" class="stateoforigin">
+
+            <label for="lgo">Local Government Of Origin</label>
+            <input type="text" name="lgo" id="lgo" class="lgo">
+
+            <label for="children">Number Of children</label>
+            <input type="text" name="children" id="children" class="children">
+
+            <label for="marital">Marital Status</label>
+            <select id="marital" name="marital">
+              <option value="">Select Status</option>
+              <option value="Single">Single</option>
+              <option value="Married">Married</option>
+            </select>
+          </fieldset>
+        </li>
+
+        <!-- References -->
+        <li>
+          <fieldset id="referee" class="referee">
+            <legend>References:</legend>
+            <div>
+              <ol>
+                <!-- Referee 1 -->
+                <li>
+                  Referee 1
+                  <ul>
+                    <li>
+                      <label for="r1Name">Name</label>
+                      <input type="text" id="r1Name" name="Referee 1 Name" class="info" placeholder="Surname, First Other" required>
+                    </li>
+                    <li>
+                      <label for="r1Work">Occupation</label>
+                      <input type="text" id="r1Work" name="Referee 1 Occupation" class="info" placeholder="e.g. Doctor" required>
+                    </li>
+                    <li>
+                      <label for="r1Email">Email</label>
+                      <input type="email" id="r1Email" name="Referee 1 Email" class="info" placeholder="example123@gmail.com" required>
+                    </li>
+                    <li>
+                      <label for="r1PhoneNo">Enter Your Phone Number</label>
+                      <input type="text" id="r1PhoneNo" name="Referee phoneNo" class="info" placeholder="+23412345678" required>
+                    </li>
+                    <li>
+                      <label for="r1Option">Relationship to Student</label>
+                      <select id="r1Option" name="Referee 1 Relationship To Student" required>
+                        <option value="">Please Choose one</option>
+                        <option value="Father">Father</option>
+                        <option value="Mother">Mother</option>
+                        <option value="Husband">Husband</option>
+                        <option value="Wife">Wife</option>
+                        <option value="Siblings">Siblings</option>
+                        <option value="Others">Others</option>
+                      </select>
+                    </li>
+                    <li>
+                      <label for="r1Upload">Upload Referee Letter</label>
+                      <input type="file" id="r1Upload" name="Referee 1 Letter" required>
+                    </li>
+                  </ul>
+                </li>
+                <!-- Referee 2 -->
+                <li>
+                  Referee 2
+                  <ul>
+                    <li>
+                      <label for="r2Name">Name</label>
+                      <input type="text" id="r2Name" name="Referee 2 Name" class="info" placeholder="Surname, First Other" required>
+                    </li>
+                    <li>
+                      <label for="r2Work">Occupation</label>
+                      <input type="text" id="r2Work" name="Referee 2 Occupation" class="info" placeholder="e.g. Doctor" required>
+                    </li>
+                    <li>
+                      <label for="r2Email">Email</label>
+                      <input type="email" id="r2Email" name="Referee 2 Email" class="info" placeholder="example123@gmail.com" required>
+                    </li>
+                    <li>
+                      <label for="r2PhoneNo">Enter Your Phone Number</label>
+                      <input type="tel" id="r2PhoneNo" name="Referee phoneNo" class="info" placeholder="+23412345678" required>
+                    </li>
+                    <li>
+                      <label for="r2Option">Relationship to Student</label>
+                      <select id="r2Option" name="Referee 2 Relationship To Student" required>
+                        <option value="">Please Choose one</option>
+                        <option value="Father">Father</option>
+                        <option value="Mother">Mother</option>
+                        <option value="Husband">Husband</option>
+                        <option value="Wife">Wife</option>
+                        <option value="Siblings">Siblings</option>
+                        <option value="Others">Others</option>
+                      </select>
+                    </li>
+                    <li>
+                      <label for="r2Upload">Upload Referee Letter</label>
+                      <input type="file" id="r2Upload" name="Referee 2 Letter" required>
+                    </li>
+                  </ul>
+                </li>
+                <!-- Referee 3 -->
+                <li>
+                  Referee 3
+                  <ul>
+                    <li>
+                      <label for="r3Name">Name</label>
+                      <input type="text" id="r3Name" name="Referee3Name" class="info" placeholder="Surname, First Other" required>
+                    </li>
+                    <li>
+                      <label for="r3Work">Occupation</label>
+                      <input type="text" id="r3Work" name="Referee3Occupation" class="info" placeholder="e.g. Doctor" required>
+                    </li>
+                    <li>
+                      <label for="r3Email">Email</label>
+                      <input type="email" id="r3Email" name="Referee 3 Email" class="info" placeholder="example123@gmail.com" required>
+                    </li>
+                    <li>
+                      <label for="r3PhoneNo">Enter Your Phone Number</label>
+                      <input type="tel" id="r3PhoneNo" name="Referee phoneNo" class="info" placeholder="+23412345678" required>
+                    </li>
+                    <li>
+                      <label for="r3Option">Relationship to Student</label>
+                      <select id="r3Option" name="Referee 3 Relationship To Student" required>
+                        <option value="">Please Choose one</option>
+                        <option value="Father">Father</option>
+                        <option value="Mother">Mother</option>
+                        <option value="Husband">Husband</option>
+                        <option value="Wife">Wife</option>
+                        <option value="Siblings">Siblings</option>
+                        <option value="Others">Others</option>
+                      </select>
+                    </li>
+                  </ul>
+                </li>
+              </ol>
+            </div>
+          </fieldset>
+        </li>
+
+        <!-- Education -->
+        <li>
+          <fieldset id="education" class="education">
+            <legend>EDUCATION:</legend>
+            <label for="pos">Place Of Study</label>
+            <input type="text" id="pos" name="pos" class="pos">
+
+            <label for="class">Select Your Class</label>
+            <select id="class" name="class" class="class" required>
+              <option value="">Please Pick One</option>
+              <option value="firstclass">First Class</option>
+              <option value="secondclassupper">Second Class Upper</option>
+              <option value="secondclasslower">Second Class Lower</option>
+              <option value="thirdclass">Third Class</option>
+            </select>
+          </fieldset>
+        </li>
+
+        <!-- Work Experience -->
+        <li>
+          <fieldset id="experience" class="experience">
+            <legend>Work experience:</legend>
+            <label>Please Select Your Work experience</label><br>
+            <input type="checkbox" name="experience" value="1-3yrs" id="exp1-2">
+            <label for="exp1-2">1-2 years</label>
+            <input type="checkbox" name="experience" value="3-5yrs" id="exp3-5">
+            <label for="exp3-5">3-5 years</label>
+            <input type="checkbox" name="experience" value="5plus" id="exp5plus">
+            <label for="exp5plus">5+ years</label>
+          </fieldset>
+        </li>
+
+        <!-- On-Going Research -->
+        <li>
+          <fieldset id="research" class="research">
+            <legend>On-Going Research:</legend>
+            <label for="research">Please Tell Us About Your On-going Research</label>
+            <textarea id="research" name="research" class="research"></textarea>
+          </fieldset>
+        </li>
+
+        <!-- Document Uploads -->
+        <li>
+          <fieldset id="upload" class="upload">
+            <legend>Document Uploads:</legend>
+            <label for="upload">Please Upload Your Documents</label>
+            <input type="file" id="upload" name="upload" class="upload">
+            <a href="thankYou.html">NEXT PAGE</a>
+          </fieldset>
+        </li>
+      </ol>
+    </div>
+  </form>
+  
+</body>
+</html>

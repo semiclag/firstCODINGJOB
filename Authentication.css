@@ -1,0 +1,118 @@
+/* 1. Global reset & box-sizing */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* 2. Page background & font */
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background: #eef2f5;
+  color: #333;
+  line-height: 1.5;
+  padding: 32px; /* was 2rem */
+}
+
+/* 3. Centered form container */
+form {
+  max-width: 500px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 8px;
+  padding: 32px; /* was 2rem */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+/* 4. Headings */
+h1 {
+  font-size: 28.8px; /* was 1.8rem */
+  text-align: center;
+  margin-bottom: 8px; /* was 0.5rem */
+}
+p.subtitle {
+  text-align: center;
+  font-size: 14.4px; /* was 0.9rem */
+  color: #666;
+  margin-bottom: 24px; /* was 1.5rem */
+}
+
+/* 5. Fieldset & legend cleanup */
+fieldset {
+  border: none;
+  padding: 0;
+  margin: 0 0 24px; /* was 1.5rem bottom */
+}
+legend {
+  font-weight: bold;
+  margin-bottom: 16px; /* was 1rem */
+  font-size: 17.6px; /* was 1.1rem */
+  color: #444;
+}
+
+/* 6. Labels above inputs */
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6.4px; /* was 0.4rem */
+  color: #333;
+}
+
+/* 7. Inputs styling */
+input[type="text"],
+input[type="password"] {
+  display: block;
+  width: 100%;
+  padding: 9.6px 12.8px; /* was 0.6rem 0.8rem */
+  margin-bottom: 16px; /* was 1rem */
+  border: 1px solid #ccd0d5;
+  border-radius: 4px;
+  transition: border-color 0.2s ease;
+}
+input[type="text"]:focus,
+input[type="password"]:focus {
+  outline: none;
+  border-color: #3b82f6;
+}
+
+/* 8. Button styling */
+button,
+input[type="button"] {
+  display: inline-block;
+  padding: 9.6px 19.2px; /* was 0.6rem 1.2rem */
+  border: none;
+  border-radius: 4px;
+  background-color: #3b82f6;
+  color: #fff;
+  font-size: 16px; /* was 1rem */
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+button:hover,
+input[type="submit"]:hover {
+  background-color: #2563eb;
+}
+
+/* 9. “Next” link styling */
+a.next-link {
+  margin-left: 16px; /* was 1rem */
+  font-size: 15.2px; /* was 0.95rem */
+  color: #3b82f6;
+  text-decoration: none;
+  vertical-align: middle;
+}
+a.next-link:hover {
+  text-decoration: underline;
+}
+
+/* 10. Small responsive tweak */
+@media (max-width: 520px) {
+  body {
+    padding: 16px; /* was 1rem */
+  }
+  form {
+    padding: 24px; /* was 1.5rem */
+  }
+}
